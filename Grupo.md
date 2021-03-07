@@ -12,6 +12,9 @@ Faço estágio de Desenvolvimento Web na Teros Open Banking. Atualmente trabalho
 
 # Kevin
 
+Trabalho na WebNets como Front end e breve conhecimento em Python.
+
+
 # Pedro Figueiredo Dias
 
 TIA: 41990455
