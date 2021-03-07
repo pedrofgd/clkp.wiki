@@ -2,6 +2,14 @@ Sobre o grupo:
 
 # Claudio
 
+TIA: 41916565
+
+Faço estágio de Desenvolvimento Web na Teros Open Banking. Atualmente trabalho construindo backend de aplicações web com Flask, mas também domino o NodeJs, fora tecnologias frontend, como html/css/js.
+
+[GitHub](https://github.com/ClaudioSiqueira)
+
+[LinkeIn](https://www.linkedin.com/in/claudio-ramos-7993891a6/)
+
 # Kevin
 
 # Pedro Figueiredo Dias
