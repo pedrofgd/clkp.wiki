@@ -25,3 +25,7 @@ Estudo mais sobre desenvolvimento de software, principalmente para web e no back
 # Ye Wei Jiang
 
 TIA: 41926293
+
+Estudo mais a logica de programação, domino Python, C++, C, Javascript, HTML e CSS.
+
+[uri](https://www.urionlinejudge.com.br/judge/pt/profile/400741)
