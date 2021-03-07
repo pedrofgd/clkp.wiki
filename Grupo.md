@@ -26,6 +26,6 @@ Estudo mais sobre desenvolvimento de software, principalmente para web e no back
 
 TIA: 41926293
 
-Estudo mais a logica de programação, domino Python, C++, C, Javascript, HTML e CSS.
+Estudo mais sobre a logica de programação, domino Python, C++, C, Javascript, HTML e CSS.
 
-[uri](https://www.urionlinejudge.com.br/judge/pt/profile/400741)
+[URI](https://www.urionlinejudge.com.br/judge/pt/profile/400741)
