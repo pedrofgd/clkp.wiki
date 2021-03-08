@@ -1,7 +1,7 @@
 # Grupo que precisa de um nome
 
-# Tema
+### Tema
  
 Alguém compra _"coisas"_ de outro alguém mediante pagamento e responsabilização de entrega dessas _"coisas"_.
 
-# [Grupo](https://github.com/Pedrofiigueiredo/04G-proj-software/wiki/Grupo)
+### [Grupo](https://github.com/Pedrofiigueiredo/04G-proj-software/wiki/Grupo)
