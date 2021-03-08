@@ -8,7 +8,7 @@ Faço estágio de Desenvolvimento Web na Teros Open Banking. Atualmente trabalho
 
 [GitHub](https://github.com/ClaudioSiqueira)
 
-[LinkeIn](https://www.linkedin.com/in/claudio-ramos-7993891a6/)
+[LinkedIn](https://www.linkedin.com/in/claudio-ramos-7993891a6/)
 
 # Kevin
 
@@ -23,7 +23,7 @@ Estudo mais sobre desenvolvimento de software, principalmente para web e no back
 
 [GitHub](https://github.com/Pedrofiigueiredo)
 
-[LinkeIn](https://linkedin.com/in/mnopedrofigueiredo)
+[LinkedIn](https://linkedin.com/in/mnopedrofigueiredo)
 
 # Ye Wei Jiang
 
