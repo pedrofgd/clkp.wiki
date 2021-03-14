@@ -21,8 +21,8 @@ Quem e o que tem interação com o negócio:
 | Atores     | Atividades                             |
 |------------|----------------------------------------|
 | **Cliente**    | Procurar e comprar produtos            |
-| **Vendedor**   | Adicionar produtos e atendimento       |
-| **Entregador** | Receber produto e entragar             |
+| **Vendedor**   | Adicionar produtos e atender clientes  |
+| **Entregador** | Receber e entragar produto             |
 
 ### Fluxo das atividades
 
