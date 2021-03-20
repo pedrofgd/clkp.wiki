@@ -8,7 +8,7 @@
     - Atores
     - Lista de Atividades
     - Fluxo das atividades
-- [📌 Diagrama de casos de uso](#-diagrama-de-casos-de-uso)
+- [📌 Diagrama de casos de uso](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Diagrama-de-casos-de-uso)
 
 ### 📄 Descrição
  
