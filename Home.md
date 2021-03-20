@@ -20,6 +20,7 @@ A **CLKP** é uma loja virtual de **produtos eletrônicos**, no estilo _marketpl
 Quem e o que tem interação com o negócio:
 
 - **Clientes**: 
+
   Criar conta na plataforma com informações pessoais
 
   Pesquisar produto que almeja
