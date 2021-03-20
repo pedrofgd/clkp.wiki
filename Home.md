@@ -43,6 +43,7 @@ Quem e o que tem interação com o negócio:
   Realizar pós e pré atendimento
 
 - **Entregador**: 
+
   Receber entrega do cliente
 
   Cadastrar um código de rastreio ao produto e comprovar entrega
