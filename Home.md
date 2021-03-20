@@ -4,11 +4,15 @@
 
 - [👨‍💻 Sobre o grupo](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Grupo)
 - [📄 Descrição](#descrição)
-- [📌 Entendendo o cenário de negócio da aplicação](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Cen%C3%A1rio-da-aplica%C3%A7%C3%A3o)
+- [📌 Entrega 1.1 - Entendendo o cenário de negócio da aplicação](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Cen%C3%A1rio-da-aplica%C3%A7%C3%A3o)
     - Atores
     - Lista de Atividades
     - Fluxo das atividades
-- [📌 Diagrama de casos de uso](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Diagrama-de-casos-de-uso)
+- [📌 Entrega 1.2 - Elaboração do diagrama de casos de uso](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Diagrama-de-casos-de-uso)
+    - Diagrama de casos de uso
+    - Regras de negócio
+    - Fluxo
+- [📌 Entrega 2 - Especificação dos cenários de caso de uso](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Diagrama-de-casos-de-uso)
 
 ### 📄 Descrição
  
