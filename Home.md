@@ -44,8 +44,11 @@ Quem e o que tem interação com o negócio:
 
 - **Entregador**: 
   Receber entrega do cliente
+
   Cadastrar um código de rastreio ao produto e comprovar entrega
+
   Enviar ao centro de logística da empresa
+
   Enviar ao cliente final
 
 ### Lista de Atividades
