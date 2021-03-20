@@ -19,9 +19,25 @@ A **CLKP** é uma loja virtual de **produtos eletrônicos**, no estilo _marketpl
 
 Quem e o que tem interação com o negócio:
 
-- **Clientes**: usuários do site
-- **Vendedores**: lojas cadastradas na plataforma
-- **Entregador**: o serviço externo que vai fazer o pedido chegar até o cliente (Correios, FedEx...)
+- **Clientes**: 
+  Criar conta na plataforma com informações pessoais
+  Pesquisar produto que almeja
+  Comparar preços entre vendedores
+  Escolher produto e realizar o pagamento
+  Perguntar informações adicionais sobre o pedido caso precise
+
+- **Vendedores**: 
+  Cadastrar produtos na vitrine da plataforma
+  Definir estoque e quantidades sobre cada produto
+  Avaliar o pedido e caso esteja normal prosseguir com a entrega do pedido
+  Embalar o pedido e enviar para a transportadora
+  Realizar pós e pré atendimento
+
+- **Entregador**: 
+  Receber entrega do cliente
+  Cadastrar um código de rastreio ao produto e comprovar entrega
+  Enviar ao centro de logística da empresa
+  Enviar ao cliente final
 
 ### Lista de Atividades
 
