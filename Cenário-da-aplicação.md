@@ -31,8 +31,8 @@ Essa página configura a primeira parte da **Entrega 1**
 
   - Receber entrega do cliente (vendedor)
   - Cadastrar um código de rastreio ao produto e comprovar entrega
-  - Enviar ao centro de logística da empresa
-  - Enviar ao cliente final
+  - Enviar o produto ao centro de logística da empresa
+  - Enviar o produto ao cliente final
 
 ## Fluxo das atividades
 
