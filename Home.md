@@ -3,7 +3,7 @@
 ### 📑 Index
 
 - [👨‍💻 Sobre o grupo](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Grupo)
-- [📄 Descrição](#descrição)
+- [📄 Descrição](#descricao)
 - [📌 Entrega 1.1 - Entendendo o cenário de negócio da aplicação](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Cen%C3%A1rio-da-aplica%C3%A7%C3%A3o)
     - Atores
     - Lista de Atividades
