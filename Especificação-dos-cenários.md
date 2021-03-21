@@ -16,6 +16,7 @@ Lembrando que os dados do nosso grupo estão [aqui](https://github.com/Pedrofiig
 ![Fluxo de solicitação do pedido](https://github.com/Pedrofiigueiredo/CLKP-developers/blob/main/assets/fluxo-solicitacao-pedido.png)
 
 ### Envio do Pedido pelo vendedor para o entregador (Claudio)
+![Solicitação do pedido - visão do vendedor](https://github.com/Pedrofiigueiredo/CLKP-developers/blob/main/assets/fluxo-visao-vendedor.jpeg)
 
 ### Envio do pedido para o cliente pelo entregador (Ye e Kevin)
 ## Vídeo exlpicativo
