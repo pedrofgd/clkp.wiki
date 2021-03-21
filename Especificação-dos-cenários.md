@@ -19,4 +19,6 @@ Lembrando que os dados do nosso grupo estão [aqui](https://github.com/Pedrofiig
 ![Solicitação do pedido - visão do vendedor](https://github.com/Pedrofiigueiredo/CLKP-developers/blob/main/assets/fluxo-visao-vendedor.jpeg)
 
 ### Envio do pedido para o cliente pelo entregador (Ye e Kevin)
+![Solicitação do pedido - visão do vendedor](https://github.com/Pedrofiigueiredo/CLKP-developers/blob/main/assets/envio-pela-transportadora.png.jpeg)
+![Solicitação do pedido - visão do vendedor](https://github.com/Pedrofiigueiredo/CLKP-developers/blob/main/assets/envio-pela-transportadora(1).png.jpeg)
 ## Vídeo exlpicativo
