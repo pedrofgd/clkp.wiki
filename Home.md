@@ -9,10 +9,10 @@
     - Lista de Atividades
     - Fluxo das atividades
 - [📌 Entrega 1.2 - Elaboração do diagrama de casos de uso](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Diagrama-de-casos-de-uso)
-    - Diagrama de casos de uso
-    - Regras de negócio
-    - Fluxo
 - [📌 Entrega 2 - Especificação dos cenários de caso de uso](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Especifica%C3%A7%C3%A3o-dos-cen%C3%A1rios)
+    - Solicitação do pedido
+    - Envio do pedido por parte do vendedor
+    - Envio do pedido por parte do entregador
 
 ### 📄 Descrição
  
