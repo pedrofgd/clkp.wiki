@@ -18,5 +18,4 @@ Lembrando que os dados do nosso grupo estão [aqui](https://github.com/Pedrofiig
 ### Envio do Pedido pelo vendedor para o entregador (Claudio)
 
 ### Envio do pedido para o cliente pelo entregador (Ye e Kevin)
-![](http://prntscr.com/10rv6b6)
 ## Vídeo exlpicativo
