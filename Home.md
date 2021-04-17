@@ -13,6 +13,7 @@
     - Solicitação do pedido
     - Envio do pedido por parte do vendedor
     - Envio do pedido por parte do entregador
+- [📌 Entrega 3 - Diagrama de classe de domínio](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/O-Diagrama-de-classe-de-dom%C3%ADnio)
 
 ### 📄 Descrição
  
