@@ -9,9 +9,9 @@ Essa página configura a primeira parte da **Entrega 1**
 > Os usuários da plataforma.
 
   - Criar conta na plataforma com informações pessoais
-  - Pesquisar produto que almeja
+  - Pesquisar e escolher produtos que deseja
   - Comparar preços entre vendedores
-  - Escolher produto e realizar o pagamento
+  - Realizar o pagamento
   - Perguntar informações adicionais sobre o pedido caso precise
 
 ### 🏬 **Vendedor**
