@@ -1,4 +1,4 @@
-<img src="https://github.com/Pedrofiigueiredo/CLKP-developers/blob/main/assets/Logo.png" />
+<img src="https://github.com/Pedrofiigueiredo/clkp/blob/main/assets/CLKP.png" />
 
 ### 📑 Index
 
