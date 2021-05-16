@@ -1,9 +1,7 @@
 **CLKP Shop**
 - [Grupo](https://github.com/Pedrofiigueiredo/clkp/wiki/Grupo)
 - Descrição
-- Atores
-- Lista de atividades
-- Fluxo das atividades
+- [Atores e atividades](https://github.com/Pedrofiigueiredo/clkp/wiki/Cen%C3%A1rio-da-aplica%C3%A7%C3%A3o)
 
 **Diagramas**
 - Casos de uso
