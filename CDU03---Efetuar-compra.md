@@ -6,6 +6,7 @@
 <br>
 
 ## Protótipo de tela
+![Tela de produto específico](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU01%20-%20Olhar%20produto%20espec%C3%ADfico.png)
 ![Tela de efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU03%20-%20Efetuar%20compra.png)
 
 <br>
