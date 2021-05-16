@@ -10,7 +10,6 @@ Também tem acesso ao menu, onde pode acessar a página "Meus pedidos".
 
 ## Protótipo de tela
 ![Tela de catálogo de produtos parte 1](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU01%20-%20Acessar%20cat%C3%A1logo%20de%20produtos.png)
-![Tela de catálogo de produtos parte 2 - menu](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU01%20-%20Menu.png)
 ![Tela de catálogo de produtos parte 3 - produto específico](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU01%20-%20Olhar%20produto%20espec%C3%ADfico.png)
 
 <br>
