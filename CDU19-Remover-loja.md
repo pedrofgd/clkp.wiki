@@ -29,5 +29,4 @@ Ações do administrdor do sistema | <br>
 
 ### Fluxos alternativos
 
-[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU17---Remover-cliente
-https://github.com/Pedrofiigueiredo/clkp/wiki/CDU18---Aprovar-criacao-da-conta-loja)
+[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU18---Aprovar-criacao-da-conta-loja)
