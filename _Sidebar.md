@@ -31,4 +31,4 @@
 > Administrador do sistema
 - [CDU17 - Remover cliente](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU17---Remover-cliente)
 - [CDU18 - Aprovar loja](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU18---Aprovar-criacao-da-conta-loja)
-- [CDU19 - Remover loja](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU19---Remover-loja)
+- [CDU19 - Remover loja](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU19-Remover-loja)
