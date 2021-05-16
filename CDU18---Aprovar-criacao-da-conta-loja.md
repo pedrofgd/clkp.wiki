@@ -31,4 +31,4 @@ Ações do administrdor do sistema | <br>
 ### Fluxos alternativos
 - Administrador do sistema não aprova criação da conta
 
-[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU17---Remover-cliente) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU19---Remover-loja)
+[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU17---Remover-cliente) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU19-Remover-loja)
