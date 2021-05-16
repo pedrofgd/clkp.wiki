@@ -33,9 +33,3 @@ Essa página configura a primeira parte da **Entrega 1**
   - Cadastrar um código de rastreio ao produto e comprovar entrega
   - Enviar o produto ao centro de logística da empresa
   - Enviar o produto ao cliente final
-
-## Fluxo das atividades
-
-Das várias formas possíveis de organizar o fluxo de atividades do negócio, escolhemos a **BPMN** (_Business Process Model and Notation_), para deixar bem claro qual o percurso de cada ator dentro da aplicação. Usamos o [Whimsical](https://whimsical.com/a) para construir o diagrama simultaneamente.
-
-<img src="https://github.com/Pedrofiigueiredo/CLKP-developers/blob/main/assets/BPMN.jpeg" />
