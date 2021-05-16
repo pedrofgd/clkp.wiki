@@ -1,35 +1,51 @@
-# Entendendo o cenário de negócio da aplicação
+# Diagrama de casos de uso
+![Diagrama de casos de uso](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/casos-de-uso.jpeg)
 
-Essa página configura a primeira parte da **Entrega 1**
+# Atores e lista de atividades
 
-## Atores e lista de atividades
-
-### 🛍️ **Cliente**
+## 🛍️ **Cliente**
 
 > Os usuários da plataforma.
 
-  - Criar conta na plataforma com informações pessoais
-  - Pesquisar e escolher produtos que deseja
-  - Comparar preços entre vendedores
-  - Realizar o pagamento
-  - Perguntar informações adicionais sobre o pedido caso precise
+* Acessar catálogo de produtos
+* Cadastrar conta
+* Adicionar ao carrinho (extensão de Acessar catálogo de produtos)
+* Efetuar compra
+* Acompanhar pedido
+* Cancelar pedido
+* Devolver produto
+* Avaliar experiência (NPS)
+* Denunciar loja
 
-### 🏬 **Vendedor**
+## 🏬 **Loja**
 
 > As lojas que se cadastram para vender seus produtos na CLKP.
 
-  - Se cadastrar no sistema para se tornar vendedor
-  - Cadastrar produtos na vitrine da plataforma
-  - Definir estoque e quantidades sobre cada produto
-  - Avaliar o pedido e caso esteja normal prosseguir com a entrega do pedido
-  - Embalar o pedido e enviar para a transportadora
-  - Realizar pós e pré atendimento
+* Cadastrar conta (informações diferentes do cliente) (passa por análise)
+* Cadastrar produto
+* Remover/Bloquear produto
+* Aprovar pedido
+* Enviar pedido a transportadora
+* Atender cliente (suporte)
+* Receber devolução / Devolver dinheiro
+* Denunciar cliente
 
-### 🚙 **Entregador**
+## 👩🏻‍💼 Administrador do sistema
+> Pessoas que trabalham na CLKP e gerenciam os usuários do sistema
 
-> Correios, FedEx... Serviços externos para fazer o produto chegar até o cliente
+- Remover cliente
+- Aprovar criação de conta loja
+- Remover loja
 
-  - Receber entrega do cliente (vendedor)
-  - Cadastrar um código de rastreio ao produto e comprovar entrega
-  - Enviar o produto ao centro de logística da empresa
-  - Enviar o produto ao cliente final
+
+# Atores secundários (externos)
+
+## Serviço de pagamento
+> Software externo que vai processar os pagamentos e fazer o dinheiro chegar onde precisa
+
+- Processar pagamentos
+
+## Transportadora
+> Empresas como Correios que faram o produto chegar da loja até o cliente
+
+- Transportar produtos (enviar e receber devoluções)
