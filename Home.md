@@ -1,19 +1,4 @@
-<img src="https://github.com/Pedrofiigueiredo/clkp/blob/main/assets/CLKP.png" />
-
-### 📑 Index
-
-- [👨‍💻 Sobre o grupo](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Grupo)
-- [📄 Descrição](#descricao)
-- [📌 Entrega 1.1 - Entendendo o cenário de negócio da aplicação](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Cen%C3%A1rio-da-aplica%C3%A7%C3%A3o)
-    - Atores
-    - Lista de Atividades
-    - Fluxo das atividades
-- [📌 Entrega 1.2 - Elaboração do diagrama de casos de uso](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Diagrama-de-casos-de-uso)
-- [📌 Entrega 2 - Especificação dos cenários de caso de uso](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/Especifica%C3%A7%C3%A3o-dos-cen%C3%A1rios)
-    - Solicitação do pedido
-    - Envio do pedido por parte do vendedor
-    - Envio do pedido por parte do entregador
-- [📌 Entrega 3 - Diagrama de classe de domínio](https://github.com/Pedrofiigueiredo/CLKP-developers/wiki/O-Diagrama-de-classe-de-dom%C3%ADnio)
+![logo](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/logo.png)
 
 ### 📄 Descrição
  
