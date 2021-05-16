@@ -22,8 +22,6 @@ Também tem acesso ao menu, onde pode acessar a página "Meus pedidos".
 <br>
 
 ## Especificação do caso de uso
-
-## Especificação do caso de uso
 <br> | CDU01 - Acessar catálogo de produtos
 ---|---
 **Descrição** | O cliente entra na página principal do sistema para olhar produtos, pesquisar <br>por itens específicos e adicionar ao carrinho. Qualquer cliente pode acessar o catálogo, <br>mas somente clientes logados podem efetuar compras.
