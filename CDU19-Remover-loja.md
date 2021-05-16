@@ -1,0 +1,32 @@
+# CDU19 - Remover loja
+
+## Fluxograma de negócio
+![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/19-remover-loja.jpeg)
+
+---
+<br>
+
+## Especificação do caso de uso
+
+<br> | CDU19 - Remover loja
+---|---
+**Descrição** | Caso uma loja se demonstre problemática para a plataforma ela <br>poderá ser excluída pelos administradores.
+**Nível** | Objetivo administrador do sistema
+**Ator principal** | Administrador do sistema
+**Pré-condições** | Cliente denunciou loja. Administrador do sistema aprovou denúncia.
+**Pós-condições** | Loja não pode mais vender no sistema pelo CNPJ e nome cadastrado.
+
+<br>
+
+---
+
+### Fluxo principal
+Ações do administrdor do sistema | <br>
+--|--
+(1) Administrador do sistema acessa página de controle do sistema; <br> (2) Administrador do sistema busca loja por CNPJ; <br>(3) Administrador do sistema remove a conta da loja do sistema; |
+
+<br>
+
+### Fluxos alternativos
+
+[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU19---Remover-loja)
