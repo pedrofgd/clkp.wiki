@@ -1,0 +1,47 @@
+# CDU10 - Cadastrar produto
+
+#### Aluno: Ye Wei Jiang
+#### TIA: 41926293
+
+<br>
+
+## Protótipo de tela
+
+![Tela de cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU10%20-%20Cadastrar%20produto.png)
+
+<br>
+
+## Fluxograma de negócio
+![Fluxo cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/10-cadastrar-produto.jpeg)
+
+---
+<br>
+
+## Especificação do caso de uso
+
+<br> | CDU10 - Cadastrar produto
+---|---
+**Descrição** | A loja adicionar um produto para ser exibido e comercializado na CLKP.
+**Nível** | Objetivo loja
+**Ator principal** | Loja
+**Pré-condições** | A loja precisa ter cadastro.<br>Loja precisa ter sido aprovada para vender produtos na plataforma. <br>A loja precisa estar logada.
+**Pós-condições** | O produto é adicionado ao catálogo da loja.
+
+<br>
+
+---
+
+### Fluxo principal
+Ações da loja | Ações do sistema
+--|--
+(1) Loja acessa a página de cadastro de produtos; <br> (2) Loja adiciona informações sobre o produto (nome, preço...); <br> (3) Loja confirma adição do produto; <br> | (4) Sistema adiciona produto ao catálogo da loja.
+
+<br>
+
+### Fluxos alternativos
+#### 2a. Informações sobre o produto inválidas
+
+
+[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU09---Criar-conta-loja) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU10---Cadastrar-produto)
+
+<br><br>
