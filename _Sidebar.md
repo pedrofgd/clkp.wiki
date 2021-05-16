@@ -1,5 +1,5 @@
 **CLKP Shop**
-- Grupo
+- [Grupo](https://github.com/Pedrofiigueiredo/clkp/wiki/Grupo)
 - Descrição
 - Atores
 - Lista de atividades
