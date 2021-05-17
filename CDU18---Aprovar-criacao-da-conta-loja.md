@@ -1,5 +1,9 @@
 # CDU18 - Aprovar criação de conta loja
+## Protótipo de tela
 
+![Tela de devolver dinheiro](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU15%20-%20Devolver%20dinheiro.png)
+
+<br>
 ## Fluxograma de negócio
 ![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/18-aprovar-conta-loja.jpeg)
 
