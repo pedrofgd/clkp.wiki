@@ -1,5 +1,5 @@
 # CDU17 - Remover cliente
-#### Aluno: Cláudio Ramos Siqueira Jr.
+#### Aluno: Claudio Ramos Siqueira Jr.
 #### TIA: 41916565
 ## Protótipo de tela
 ![Tela remover cliente](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU17-P1-Removercliente.jpeg)
