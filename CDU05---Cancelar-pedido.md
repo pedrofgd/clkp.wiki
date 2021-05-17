@@ -14,7 +14,7 @@ Cancelar pedido é uma opção que aparece na tela de "Acompanhar pedido" **some
 <br>
 
 ## Fluxograma de negócio
-![Fluxo cancelar pedido](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/5-cancelar-pedido.jpeg)
+![Fluxo cancelar pedido](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/5%20cancelar%20pedido.png)
 
 ---
 <br>
