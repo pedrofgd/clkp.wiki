@@ -12,7 +12,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/10-cadastrar-produto.jpeg)
+![Fluxo cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/10%20cadastrar%20produto.png)
 
 ---
 <br>
