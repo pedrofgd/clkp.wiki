@@ -4,11 +4,9 @@
 ## Protótipo de tela
 ![Tela remover loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU19-P1-Removerloja.jpeg)
 ![Tela remover loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU19-P2-Removerloja.jpeg)
-
 <br>
 
 ## Fluxograma de negócio
-
 ![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/19-remover-loja.jpeg)
 
 ---
