@@ -12,7 +12,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo remover ou bloquear produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/11-remover-ou-bloquear-produto.jpeg)
+![Fluxo remover ou bloquear produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/11%20Remover%20ou%20bloquear%20produto.png)
 
 ---
 <br>
