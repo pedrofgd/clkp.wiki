@@ -14,7 +14,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo acompanhar pedido](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/4-acompanhar-pedido.jpeg)
+![Fluxo acompanhar pedido](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/4%20acompanhar%20pedido.png)
 
 ---
 <br>
