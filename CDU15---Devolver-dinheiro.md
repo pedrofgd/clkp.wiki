@@ -43,4 +43,4 @@ Ações da loja | Ações do sistema | Ações do cliente
 - Produto devolvido com problemas
 
 
-[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU14---Atender-cliente) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU16---Remover-cliente)
+[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU14---Atender-cliente) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU16---DenunciarRemover-cliente)
