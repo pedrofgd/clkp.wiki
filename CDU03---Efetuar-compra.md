@@ -12,7 +12,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/3-efetuar-compra.jpeg)
+![Fluxo efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/3%20efetuar%20compra.jpeg)
 
 ---
 <br>
