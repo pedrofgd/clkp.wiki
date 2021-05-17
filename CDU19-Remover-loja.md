@@ -1,4 +1,6 @@
 # CDU19 - Remover loja
+#### Aluno: Kevin Yao Ji
+#### TIA: 41916492
 ## Protótipo de tela
 ![Tela remover loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU19-P1-Removerloja.jpeg)
 ![Tela remover loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU19-P2-Removerloja.jpeg)
