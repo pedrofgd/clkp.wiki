@@ -1,7 +1,7 @@
 # CDU17 - Remover cliente
 ## Protótipo de tela
 
-![Tela de devolver dinheiro](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU17-P1-Removercliente.png)
+!(https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU17-P1-Removercliente.jpeg)
 
 <br>
 ## Fluxograma de negócio
