@@ -1,5 +1,5 @@
 # CDU18 - Aprovar criação de conta loja
-#### Aluno: Cláudio Ramos Siqueira Jr.
+#### Aluno: Claudio Ramos Siqueira Jr.
 #### TIA: 41916565
 ## Protótipo de tela
 
