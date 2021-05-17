@@ -12,7 +12,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo avaliar experiencia](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/7-avaliar-experiencia-nps.jpeg)
+![Fluxo avaliar experiencia](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/7%20avaliar%20experiencia%20nps.png)
 
 ---
 <br>
