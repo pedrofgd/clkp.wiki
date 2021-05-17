@@ -12,7 +12,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo denunciar loja]()
+![Fluxo denunciar loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/8%20denunciar%20loja.png)
 
 ---
 <br>
