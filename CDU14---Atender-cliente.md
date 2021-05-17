@@ -14,7 +14,7 @@ Um chat para atender o cliente fica na tela daquela venda específica, que é ac
 <br>
 
 ## Fluxograma de negócio
-![Fluxo atender cliente](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/14-atender-cliente-suporte.jpeg)
+![Fluxo atender cliente](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/14%20atender%20cliente%20suporte.png)
 
 ---
 <br>
