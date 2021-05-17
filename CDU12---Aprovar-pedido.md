@@ -12,7 +12,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo aprovar pedido](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/12-aprovar-pedido.jpeg)
+![Fluxo aprovar pedido](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/12%20aprovar%20pedido.png)
 
 ---
 <br>
