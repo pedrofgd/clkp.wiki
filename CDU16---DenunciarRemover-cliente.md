@@ -1,4 +1,4 @@
-# CDU15 - Denunciar cliente
+# CDU16 - Denunciar cliente
 
 #### Aluno: Ye Wei Jiang
 #### TIA: 41926293
@@ -21,11 +21,11 @@
 
 <br> | CDU15 - Receber devolução / Devolver dinheiro
 ---|---
-**Descrição** | Caso em que o cliente deseja devolver o produto recebido.
+**Descrição** | Caso, em uma devolução de pedido, a loja devolva a quantia paga pelo cliente mas o cliente não devolva o produto.
 **Nível** | Objetivo loja
 **Ator principal** | Loja
-**Pré-condições** | O cliente deve ter solicitado a devolução do produto. <br>O sistema deve ter aceito a solicitação do cliente.
-**Pós-condições** | O cliente recebe seu dinheiro de volta. <br>A loja recebe o produto de volta.
+**Pré-condições** | Em uma situação de devolução de pedido, a loja devolveu o pagamento, mas o cliente não enviou o produto de volta.
+**Pós-condições** | O cliente que não seguiu a política é excluído da plataforma. O administrador do sistema reembolsa a loja pelo prejuízo.
 
 <br>
 
