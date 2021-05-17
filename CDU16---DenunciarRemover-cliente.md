@@ -7,7 +7,7 @@
 
 ## Protótipo de tela
 
-![Tela de devolver dinheiro](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU15%20-%20Devolver%20dinheiro.png)
+![Tela de devolver dinheiro](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU16%20-%20Denunciar%20cliente.png)
 
 <br>
 
