@@ -1,5 +1,5 @@
 # Diagrama de casos de uso
-![Diagrama de casos de uso](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/casos-de-uso.jpeg)
+![Diagrama de casos de uso](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-de-casos-de-uso.png)
 
 # Atores e lista de atividades
 
