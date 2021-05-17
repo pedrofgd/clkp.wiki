@@ -1,6 +1,6 @@
 # CDU17 - Remover cliente
 ## Protótipo de tela
-
+![Tela](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU17-P1-Removercliente.jpeg)
 ![Tela](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU17-P2-Removercliente.jpeg)
 
 <br>
