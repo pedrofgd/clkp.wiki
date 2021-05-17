@@ -1,14 +1,13 @@
 # CDU17 - Remover cliente
-
-## Fluxograma de negócio
-![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/17-remover-cliente.jpeg)
-
----
-<br>
 ## Protótipo de tela
 
 ![Tela de devolver dinheiro](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU15%20-%20Devolver%20dinheiro.png)
 
+<br>
+## Fluxograma de negócio
+![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/17-remover-cliente.jpeg)
+
+---
 <br>
 
 ## Especificação do caso de uso
