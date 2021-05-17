@@ -12,7 +12,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo criar conta cliente](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/2-criar-conta-cliente.jpeg)
+![Fluxo criar conta cliente](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/2%20criar%20conta%20cliente.png)
 
 ---
 <br>
