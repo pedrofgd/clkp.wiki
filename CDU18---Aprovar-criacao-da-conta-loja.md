@@ -7,6 +7,7 @@
 ![Tela de aproar criação de loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU18-P2-Aproarcriaçãodeloja.jpeg)
 
 <br>
+
 ## Fluxograma de negócio
 ![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/18-aprovar-conta-loja.jpeg)
 
