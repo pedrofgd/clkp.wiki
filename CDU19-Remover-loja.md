@@ -9,7 +9,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/19%20remover%20loja.png)
+![Fluxo remover loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/19%20remover%20loja.png)
 
 ---
 <br>
