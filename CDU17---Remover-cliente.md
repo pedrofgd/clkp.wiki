@@ -6,6 +6,7 @@
 ![Tela remover cliente](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU17-P2-Removercliente.jpeg)
 
 <br>
+
 ## Fluxograma de negócio
 ![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/17%20remover%20cliente.png)
 
