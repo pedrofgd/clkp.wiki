@@ -13,7 +13,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo criar conta loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/9-criar-conta-loja.jpeg)
+![Fluxo criar conta loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/9%20criar%20conta%20loja.png)
 
 ---
 <br>
