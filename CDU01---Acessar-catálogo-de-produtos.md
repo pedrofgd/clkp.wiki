@@ -15,7 +15,7 @@ Também tem acesso ao menu, onde pode acessar a página "Meus pedidos".
 <br>
 
 ## Fluxograma de negócio
-![Fluxo acessar catalogo de produtos](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/1%20acessar%20catalogo%20produtos.png)
+![Fluxo acessar catalogo de produtos](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/1%20acessar%20catalogo%20de%20produtos.png)
 
 ---
 <br>
