@@ -26,7 +26,7 @@
 - [CDU13 - Enviar pedido](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU13---Enviar-pedido-a-transportadora)
 - [CDU14 - Atender cliente](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU14---Atender-cliente)
 - [CDU15 - Devolver dinheiro](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU15---Devolver-dinheiro)
-- [CDU16 - Denunciar cliente](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU16---DenunciarRemover-cliente)
+- [CDU16 - Denunciar cliente](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU16---Denunciar-cliente)
 
 > Administrador do sistema
 - [CDU17 - Remover cliente](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU17---Remover-cliente)
