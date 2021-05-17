@@ -12,7 +12,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/15-devolver-dinheiro.jpeg)
+![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/15%20devolver%20dinheiro.png)
 
 ---
 <br>
