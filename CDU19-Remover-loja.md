@@ -1,7 +1,7 @@
 # CDU19 - Remover loja
 ## Protótipo de tela
-
-![Tela](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU19-P2-Removerloja.jpeg)
+![Tela remover loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU19-P1-Removerloja.jpeg)
+![Tela remover loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU19-P2-Removerloja.jpeg)
 
 <br>
 ## Fluxograma de negócio
