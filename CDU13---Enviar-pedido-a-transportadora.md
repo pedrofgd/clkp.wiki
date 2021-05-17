@@ -15,7 +15,7 @@ A loja pode confirmar essa opção tanto na página "Suas vendas" quanto na pág
 <br>
 
 ## Fluxograma de negócio
-![Fluxo enviar pedido a transportadora](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/13-enviar-pedido-a-transportadora.jpeg)
+![Fluxo enviar pedido a transportadora](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/13%20enviar%20pedido%20a%20transportadora.png)
 
 ---
 <br>
