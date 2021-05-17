@@ -14,7 +14,7 @@
 <br>
 
 ## Fluxograma de negócio
-![Fluxo devolver produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/6-devolver-produto.jpeg)
+![Fluxo devolver produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/6%20devolver%20produto.png)
 
 ---
 <br>
