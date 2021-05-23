@@ -13,6 +13,10 @@
 
 <br>
 
+## Diagrama de sequência inicial
+
+![Diagrama de sequência de Efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-de-sequencia-04-acompanhar-pedido.png)
+
 ## Fluxograma de negócio
 ![Fluxo acompanhar pedido](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/4%20acompanhar%20pedido.png)
 
