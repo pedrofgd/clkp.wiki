@@ -41,6 +41,13 @@ Ações da loja | Ações do sistema
 ### Fluxos alternativos
 #### 2a. Informações sobre o produto inválidas
 
+<br>
+
+---
+
+## Diagrama de Sequência Inicial
+![diagrama de sequencia inicial cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/10%20cadastrar%20produto.png)
+
 
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU09---Criar-conta-loja) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU10---Cadastrar-produto)
 
