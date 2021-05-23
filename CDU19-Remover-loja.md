@@ -12,14 +12,6 @@
 <br>
 ## Diagrama de sequencia inicial
 
-**Passo a passo:**
-* 1 - **Administrador acessa lojas**
-* 2 - Sistema exibe as lojas
-* 3 - **Administrador busca loja por CNPJ**
-* 4 - Sistema exibe informações da loja
-* 5 - **Administrador solicita remoção da loja**
-* 6 - Sistema notifica loja removida
-
 ![Fluxo acessar catalogo de produtos](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-sequencia-remover-loja.png)
 
 ## Fluxograma de negócio
