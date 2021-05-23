@@ -21,7 +21,7 @@
 * 6 - **Cliente efetua compra**
 * 7 - Sistema envia dados para o serviço de pagamento e notifica cliente sobre pagamento efetuado
 
-![Diagrama de sequência de Efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-sequencia-efetuar-compra.png)
+![Diagrama de sequência de Efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-de-sequencia-03-efetuar-compra.png)
 
 ## Fluxograma de negócio
 ![Fluxo efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/3%20efetuar%20compra.png)
