@@ -34,4 +34,6 @@ Ações do administrdor do sistema | <br>
 
 ### Fluxos alternativos
 
+### Diagrama de Sequência Inicial
+
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU16---Denunciar-cliente) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU18---Aprovar-criacao-da-conta-loja)
