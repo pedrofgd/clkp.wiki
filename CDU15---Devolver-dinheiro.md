@@ -42,5 +42,11 @@ Ações da loja | Ações do sistema | Ações do cliente
 - Cliente não envia o produt ode volta
 - Produto devolvido com problemas
 
+<br>
+
+---
+
+## Diagrama de Sequência Inicial
+![diagrama de sequencia inicial cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/15%20devolver%20dinheiro.png)
 
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU14---Atender-cliente) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU16---Denunciar-cliente)
