@@ -45,6 +45,12 @@ Ações da loja | Ações do sistema
 
 ### Fluxos alternativos
 
+<br>
+
+---
+
+## Diagrama de Sequência Inicial
+![diagrama de sequencia inicial cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/13%20enviar%20pedido%20a%20transportadora.png)
 
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU12---Aprovar-pedido) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU14---Atender-cliente)
 
