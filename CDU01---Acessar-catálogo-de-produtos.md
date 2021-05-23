@@ -14,6 +14,17 @@ Também tem acesso ao menu, onde pode acessar a página "Meus pedidos".
 
 <br>
 
+## Diagrama de sequencia inicial
+
+**Passo a passo:**
+* 1 - **Cliente acessa catalogo de produtos**
+* 2 - Sistema exibe os produtos
+* 3 - **Cliente adiciona produtos ao carrinho com as especificações do produto exigidas**
+* 4 - Sistema direciona cliente para a página de login
+* 5 - **Cliente efetua login**
+
+![Fluxo acessar catalogo de produtos](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-de-sequencia-01-acessar-catalogo.png)
+
 ## Fluxograma de negócio
 ![Fluxo acessar catalogo de produtos](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/1%20acessar%20catalogo%20de%20produtos.png)
 
