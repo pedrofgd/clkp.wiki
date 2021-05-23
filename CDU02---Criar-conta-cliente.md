@@ -11,6 +11,13 @@
 
 <br>
 
+## Diagrama de sequencia inicial
+
+![Fluxo acessar catalogo de produtos](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-de-sequencia-02-criar-conta-cliente.png)
+
+## Fluxograma de negócio
+![Fluxo acessar catalogo de produtos](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/1%20acessar%20catalogo%20de%20produtos.png)
+
 ## Fluxograma de negócio
 ![Fluxo criar conta cliente](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/2%20criar%20conta%20cliente.png)
 
