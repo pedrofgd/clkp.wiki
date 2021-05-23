@@ -38,8 +38,7 @@ A loja pode confirmar essa opção tanto na página "Suas vendas" quanto na pág
 Ações da loja | Ações do sistema
 --|--
 (1) Loja separa e embala o produto do cliente; <br> (2) Loja envia o produto para a transportadora; <br> (3) Loja acessa o sistema e sinaliza que fez o envio; | (4) Sistema altera o status do pedido para “Entregue a transportadora”; <br> (5) Sistema notifica o usuário por email de que o produto foi entregue a transportadora e logo deverá chegar até ele;
-(6) Sistema aciona o sistema de pagamento para enviar o valor do pedido para a loja;
-(7) Sistema notifica a loja por email de que o valor do pedido foi pago.
+|  |(6) Sistema aciona o sistema de pagamento para enviar o valor do pedido para a loja; <br> (7) Sistema notifica a loja por email de que o valor do pedido foi pago.
 
 <br>
 
