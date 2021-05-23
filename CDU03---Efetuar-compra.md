@@ -96,6 +96,6 @@ Ações do **cliente** | Ações do **sistema**
 <br> | (1) Sistema envia email para o cliente informando que o pagamento não foi aprovado
 #2) Cliente acessa o link do email; | (3) Volta para o passo 4 do fluxo principal.
 
-[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU02---Criar-conta-cliente) | [próximo]()
+[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU02---Criar-conta-cliente) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU04---Acompanhar-pedido)
 
 <br><br>
