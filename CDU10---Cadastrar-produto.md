@@ -49,6 +49,6 @@ Ações da loja | Ações do sistema
 ![diagrama de sequencia inicial cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/10%20cadastrar%20produto.png)
 
 
-[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU09---Criar-conta-loja) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU10---Cadastrar-produto)
+[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU09---Criar-conta-loja) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU11---Remover-ou-bloquear-produto)
 
 <br><br>
