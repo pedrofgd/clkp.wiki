@@ -45,7 +45,7 @@ Ações da loja | Ações do sistema
 ---
 
 ## Diagrama de Sequência Inicial
-![diagrama de sequencia inicial cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/11%20remover%20bloquear%20produto.png)
+![diagrama de sequencia inicial Remover ou bloquear produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/11%20remover%20bloquear%20produto.png)
 
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU10---Cadastrar-produto) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU12---Aprovar-pedido)
 
