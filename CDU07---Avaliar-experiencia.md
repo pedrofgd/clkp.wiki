@@ -11,6 +11,12 @@
 
 <br>
 
+
+## Diagrama de sequência inicial
+
+![Diagrama de sequência de Efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-sequencia-07-avaliar-experiencia.png)
+
+
 ## Fluxograma de negócio
 ![Fluxo avaliar experiencia](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/7%20avaliar%20experiencia%20nps.png)
 
