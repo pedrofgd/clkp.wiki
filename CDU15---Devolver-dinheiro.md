@@ -32,10 +32,12 @@
 ---
 
 ### Fluxo principal
-Ações da loja | Ações do sistema | Ações do cliente
---|--|--
-(2) Loja invoca o sistema de pagamento para devolver o dinheiro; <br> (5) Loja recebe o produto de volta. | (1) Sistema notifica a loja da necessidade de devolução; <br> (3) Sistema de pagamento envia o dinheiro para o cliente; | (4) Cliente envia o produto de volta;
+Ações da loja | Ações do sistema | Ações do cliente | Ações do serviço de pagamento
+--|--|--|--
+(2) Loja aceita a devolução; | (1) Sistema notifica a loja da necessidade de devolução; <br> (3) Sistema pede a cliente devolver o produto; | (4) Cliente envia o produto de volta; | 
+(7) Loja recebe o produto de volta|(5) Sistema invoca o sistema de pagamento para devolver o dinheiro|  |(6) Sistema de pagamento envia o dinheiro para o cliente
 
+|
 <br>
 
 ### Fluxos alternativos
