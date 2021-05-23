@@ -1,12 +1,26 @@
 # CDU19 - Remover loja
-#### Aluno: Kevin Yao Ji
+#### Aluno: Kevin Yao Ji <br>
+
 #### TIA: 41916492
+<br>
+
 ## Protótipo de tela
 ![Tela remover loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU19-P1-Removerloja.jpeg)
 ![Tela remover loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU19-P2-Removerloja.jpeg)
 
 ---
 <br>
+## Diagrama de sequencia inicial
+
+**Passo a passo:**
+* 1 - **Administrador acessa lojas**
+* 2 - Sistema exibe as lojas
+* 3 - **Administrador busca loja por CNPJ**
+* 4 - Sistema exibe informações da loja
+* 5 - **Administrador solicita remoção da loja**
+* 6 - Sistema notifica loja removida
+
+![Fluxo acessar catalogo de produtos](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-sequencia-remover-loja.png)
 
 ## Fluxograma de negócio
 ![Fluxo remover loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/19%20remover%20loja.png)
