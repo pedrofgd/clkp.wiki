@@ -47,6 +47,6 @@ Ações da loja | Ações do sistema
 ---
 
 ## Diagrama de Sequência Inicial
-![diagrama de sequencia inicial cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/14%20atender%20cliente.png)
+![diagrama de sequencia inicial atender cliente](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/14%20atender%20cliente.png)
 
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU13---Enviar-pedido-a-transportadora) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU15---Devolver-dinheiro)
