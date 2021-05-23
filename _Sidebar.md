@@ -7,7 +7,7 @@
 - [Casos de uso](https://github.com/Pedrofiigueiredo/clkp/wiki/Cen%C3%A1rio-da-aplica%C3%A7%C3%A3o)
 - Diagrama de classes
 
-**Especificações**
+**Especificações, protótipo e diagrama de sequência**
 > Cliente
 - [CDU01 - Acessar catálogo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU01---Acessar-cat%C3%A1logo-de-produtos)
 - [CDU02 - Criar conta cliente](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU02---Criar-conta-cliente)
