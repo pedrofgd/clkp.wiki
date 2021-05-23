@@ -39,5 +39,8 @@ Ações do administrdor do sistema | <br>
 
 ### Fluxos alternativos
 - Administrador do sistema não aprova criação da conta
+### Diagrama de Sequência Inicial
+![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU18-AprovarlojaDiagrama.jpeg)
 
+CDU18-AprovarlojaDiagrama.jpeg
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU17---Remover-cliente) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU19-Remover-loja)
