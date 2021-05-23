@@ -42,6 +42,6 @@ Ações do **cliente** | Ações do **sistema**
 ### Fluxos alternativos
 - 
 
-[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU03---Efetuar-compra) | [próximo]()
+[anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU03---Efetuar-compra) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU05---Cancelar-pedido)
 
 <br><br>
