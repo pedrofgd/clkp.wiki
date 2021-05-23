@@ -13,6 +13,11 @@
 
 <br>
 
+## Diagrama de sequência inicial
+
+![Diagrama de sequência de Efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-de-sequencia-06-devolver-produto.png)
+
+
 ## Fluxograma de negócio
 ![Fluxo devolver produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/6%20devolver%20produto.png)
 
