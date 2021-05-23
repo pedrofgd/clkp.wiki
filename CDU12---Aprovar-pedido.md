@@ -42,6 +42,12 @@ Ações da loja | Ações do sistema
 ### Fluxos alternativos
 #### 2a. Loja não aprova o pedido
 
+<br>
+
+---
+
+## Diagrama de Sequência Inicial
+![diagrama de sequencia inicial cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/12%20aprovar%20pedido.png)
 
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU11---Remover-ou-bloquear-produto) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU13---Enviar-pedido-a-transportadora)
 
