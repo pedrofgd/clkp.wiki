@@ -35,5 +35,6 @@ Ações do administrdor do sistema | <br>
 ### Fluxos alternativos
 
 ### Diagrama de Sequência Inicial
+![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/17%20remover%20cliente.png)
 
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU16---Denunciar-cliente) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU18---Aprovar-criacao-da-conta-loja)
