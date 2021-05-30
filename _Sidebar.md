@@ -5,7 +5,7 @@
 
 **Diagramas**
 - [Casos de uso](https://github.com/Pedrofiigueiredo/clkp/wiki/Cen%C3%A1rio-da-aplica%C3%A7%C3%A3o)
-- Diagrama de classes
+- [Diagrama de classes](https://github.com/Pedrofiigueiredo/clkp/wiki/Diagrama-de-classe-de-dom%C3%ADnio)
 
 **Especificações, protótipos e diagramas de sequência**
 > Cliente
