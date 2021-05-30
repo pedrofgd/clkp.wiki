@@ -1,3 +1,3 @@
 # Diagrama de classe de domínio
 
-![Diagrama de classes](https://github.com/Pedrofiigueiredo/CLKP-developers/blob/main/assets/diagrama-classes.png)
+![Diagrama de classes](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-de-classes.png)
