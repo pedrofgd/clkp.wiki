@@ -34,13 +34,17 @@
 ### Fluxo principal
 Ações da loja | Ações do sistema
 --|--
-(1) Loja acessa a página de cadastro de produtos; <br> (3) Loja adiciona informações sobre o produto (nome, preço, descrição, quantidade disponível, imagem); <br> (4) Loja confirma adição do produto; <br> | (2) Sistema exibe formulário; <br> (5) Sistema adiciona produto ao catálogo da loja; <br> (6) Sistema notifica a loja de que o cadastro foi realizado com sucesso.
+(1) Loja acessa a página de cadastro de produtos; <br> (3) Loja adiciona informações sobre o produto (nome, preço, descrição, quantidade disponível, imagem); <br> (4) Loja confirma a adição do produto; <br> | (2) Sistema exibe formulário; <br> (5) Sistema adiciona produto ao catálogo da loja; <br> (6) Sistema notifica a loja de que o cadastro foi realizado com sucesso.
 
 <br>
 
 ### Fluxos alternativos
-#### 2a. Informações sobre o produto inválidas
-
+#### 5a. Informações sobre o produto faltando
+Ações da loja | Ações do sistema
+--|--
+ <br> | (1) Sistema informa para a loja o campo que está faltando e pede o preenchimento;
+ (2) cliente preenche o campo vazio e confirma a adição do produto;|<br>   
+ <br> | (3) Volta para o passo 5 do fluxo principal;
 <br>
 
 ---
