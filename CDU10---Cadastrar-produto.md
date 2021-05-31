@@ -34,7 +34,7 @@
 ### Fluxo principal
 Ações da loja | Ações do sistema
 --|--
-(1) Loja acessa a página de cadastro de produtos; <br> (3) Loja adiciona informações sobre o produto (nome, preço, descrição, quantidade disponível, imagem); <br> (4) Loja confirma a adição do produto; <br> | (2) Sistema exibe formulário; <br> (5) Sistema adiciona produto ao catálogo da loja; <br> (6) Sistema notifica a loja de que o cadastro foi realizado com sucesso.
+(1) Loja acessa a página de cadastro de produtos; <br> (3) Loja adiciona informações sobre o produto (nome, preço, descrição, quantidade disponível, formas de pagamentos aceitas, parcelas disponiveis, imagem); <br> (4) Loja confirma a adição do produto; <br> | (2) Sistema exibe formulário; <br> (5) Sistema adiciona produto ao catálogo da loja; <br> (6) Sistema notifica a loja de que o cadastro foi realizado com sucesso.
 
 <br>
 
