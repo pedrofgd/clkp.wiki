@@ -29,6 +29,8 @@
 
 ![Diagrama de sequência de Efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/03%20Efetuar%20compra.png)
 
+[Link da imagem em PNG, caso facilite para visualizar](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/03%20Efetuar%20compra.png)
+
 ## Fluxograma de negócio
 ![Fluxo efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/3%20efetuar%20compra.png)
 
