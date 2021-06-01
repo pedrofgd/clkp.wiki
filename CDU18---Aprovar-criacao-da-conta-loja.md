@@ -3,7 +3,7 @@
 #### TIA: 41916565
 ## Protótipo de tela
 
-![Tela de aproar criação de loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/CDU18-P1-aprovarLoja.png)
+![Tela de aproar criação de loja](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/aprovarLoja.png)
 
 
 <br>
