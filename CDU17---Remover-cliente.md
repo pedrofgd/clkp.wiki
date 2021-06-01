@@ -2,7 +2,7 @@
 #### Aluno: Claudio Ramos Siqueira Jr.
 #### TIA: 41916565
 ## Protótipo de tela
-![Tela remover cliente](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/image.jpeg)
+![Tela remover cliente](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/image.png)
 
 <br>
 
