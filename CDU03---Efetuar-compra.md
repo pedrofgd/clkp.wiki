@@ -27,7 +27,7 @@
 
 ## Diagrama de sequência completo
 
-![Diagrama de sequência de Efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/03%20Efetuar%20compra.jpeg)
+![Diagrama de sequência de Efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/03%20Efetuar%20compra.png)
 
 ## Fluxograma de negócio
 ![Fluxo efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/3%20efetuar%20compra.png)
