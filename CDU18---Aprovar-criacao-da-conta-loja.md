@@ -10,7 +10,7 @@
 
 ## Fluxograma de negócio
 
-![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/18-aprovar-conta-loja.jpeg)
+![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/casos/18%20aprovar%20conta%20loja.png)
 
 ---
 <br>
