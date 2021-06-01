@@ -51,13 +51,17 @@ Ações da loja | Ações do sistema
 
 ## Diagrama de Sequência Inicial
 ![diagrama de sequencia inicial cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/10%20cadastrar%20produto%20inicial.png)
-
 <br>
 
 ---
 
 ## Diagrama de Sequência Final
 ![diagrama de sequencia final cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/10%20cadastrar%20produto%20final.png)
+<br>
+---
+
+## Diagrama de Classe de Projeto
+![Diagrama de Classe de Projeto cadastrar produto](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/10%20cadastrar%20produto%20diagrama%20de%20Classes%20de%20Projeto.png)
 
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU09---Criar-conta-loja) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU11---Remover-ou-bloquear-produto)
 
