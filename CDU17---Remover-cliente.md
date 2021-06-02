@@ -37,6 +37,6 @@ Ações do administrdor do sistema | <br>
 ![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/telas/diagrama-CDU17.jpeg)
 
 ### Diagrama de Sequência Final
-![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-sequencia-remover-loja.png)
+![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-sequencia-remover-cliente.jpeg)
 
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU16---Denunciar-cliente) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU18---Aprovar-criacao-da-conta-loja)
