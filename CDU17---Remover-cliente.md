@@ -39,4 +39,7 @@ Ações do administrdor do sistema | <br>
 ### Diagrama de Sequência Final
 ![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-sequencia-remover-cliente.jpeg)
 
+### Diagrama de Classe
+![Fluxo receber devolução](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagramas/diagrama-classe-remover-cliente.jpeg)
+
 [anterior](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU16---Denunciar-cliente) | [próximo](https://github.com/Pedrofiigueiredo/clkp/wiki/CDU18---Aprovar-criacao-da-conta-loja)
