@@ -3,6 +3,8 @@
 **Aluno:** Pedro Figueiredo Dias <br>
 **TIA:** 41990455
 
+**Obs:** Esse é o **principal**. Os demais que eu fiz são um bônus.
+
 <br>
 
 ## Protótipo de tela
