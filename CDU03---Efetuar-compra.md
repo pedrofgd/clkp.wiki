@@ -52,12 +52,14 @@ Ações do **cliente** | Ações do **sistema** | Ações da loja
 --|--|--
 (1) O cliente adiciona a quantidade de produtos que deseja ao carrinho | <br> | 
 (2) O cliente seleciona as opções exigidas para cada produto no carrinho (cor, quantidade) | <br> |
-(3) Cliente acessa a página de carrinho que mostra os produtos adicionados | (4) Sistema preenche endereço de entrega com os dados da conta do cliente |
-(5) Cliente seleciona forma de pagamento e fornece os dados necessários | <br> |
-(6) Cliente efetua compra | (7) Sistema envia dados de pagamento para serviço de pagamento |
-<br> | (8) Sistema atualiza o status do pedido para “Pagamento efetuado” | <br>
-<br> | (9) Sistema notifica o cliente por email sobre a atualização no status. | <br>
-<br> | <br> | (10) A loja recebe o pedido.
+(3) Cliente acessa a página de carrinho que mostra os produtos adicionados | (4) Sistema busca pedidos no carrinho do cliente |
+<br> | (5) Sistema preenche endereço de entrega com os dados da conta do cliente |
+<br> | (6) Sistema exibe informações do carrinho |
+(7) Cliente seleciona forma de pagamento e fornece os dados necessários | (9) Sistema preenche as informações de pagamento |
+(10) Cliente efetua compra | (11) Sistema envia dados de pagamento para serviço de pagamento |
+<br> | (12) Sistema atualiza o status do pedido para “Pagamento efetuado” | <br>
+<br> | (13) Sistema notifica a loja sobre o novo pedido. | (14) Loja recebe e começa a preparar o pedido
+<br> | (15) Sistema notifica o cliente sobre a atualização no status do pedido.  |
 
 <br>
 
