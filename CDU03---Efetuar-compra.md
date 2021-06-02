@@ -12,14 +12,6 @@
 <br>
 
 ## Diagrama de sequência inicial
-**Passo a passo**:
-* 1 - **Cliente adiciona pedidos ao carrinho**
-* 2 - **Cliente seleciona opções exigidas para cada produto**
-* 3 - **Cliente acessa página do carrinho**
-* 4 - Sistema exibe produtos no carrinho
-* 5 - **Cliente adiciona forma de pagamento**
-* 6 - **Cliente efetua compra**
-* 7 - Sistema envia dados para o serviço de pagamento e notifica cliente sobre pagamento efetuado
 
 ![Diagrama de sequência de Efetuar compra](https://github.com/Pedrofiigueiredo/clkp/blob/master/assets/diagrama%20de%20sequencia/EfetuarCompra%20inicial.png)
 
